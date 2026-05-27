@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Виведення матриці в DOM</title>
+
+    <style>
+      table {
+        border-collapse: collapse;
+        margin-top: 20px;
+      }
+
+      td {
+        border: 1px solid black;
+        padding: 10px;
+        text-align: center;
+        width: 50px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="matrix-container"></div>
+
+    <script>
+      function renderMatrix(aa, containerId = "matrix-container") {
+        const container = document.getElementById(containerId);
+        container.innerHTML = "";
+        const table = document.createElement("table");
+        for (let i = 0; i < aa.length; i++) {
+          const tr = document.createElement("tr");
+          for (let j = 0; j < aa[i].length; j++) {
+            const td = document.createElement("td");
+            td.textContent = aa[i][j];
+            tr.appendChild(td);
+          }
+          table.appendChild(tr);
+        }
+        container.appendChild(table);
+      }
+
+      // Приклад матриці
+      const aa = [
+        [1, 2, 3],
+        [4, 5, 6],
+        [7, 8, 9],
+      ];
+      // Виведення
+      renderMatrix(aa, "matrix-container");
+    </script>
+  </body>
+</html>

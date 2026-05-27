@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let aa = [];
+      let cc = [];
+      for (let i = 0; i <= 4; i++) {
+        let bb = [];
+        let dd = [];
+        for (let j = 0; j <= 2; j++) {
+          let a = Math.ceil(Math.random() * 100 + 100);
+          bb.push(a);
+          dd.push(a);
+        }
+        aa.push(bb);
+        cc.push(dd);
+      }
+      console.log(cc);
+      for (let i = 0; i <= 4; i++) {
+        for (let j = 0; j <= 2; j++) {
+          if (aa[i][j] % 2 === 0) {
+            aa[i][j] *= 2;
+            continue;
+          }
+          aa[i][j] = 0;
+        }
+      }
+      console.log(aa);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <p id="result"></p>
+  </body>
+  <script>
+    const res = document.getElementById("result");
+
+    const names = ["Dmytro", "Mykola", "Vlad", "Oleg", "Olena"];
+
+    let idn = Math.ceil(Math.random() * 5) - 1;
+    let val = {
+      name: "",
+      val: [],
+    };
+
+    val.name = names[idn];
+    let aa = [];
+    for (let i = 0; i < Math.ceil(Math.random() * 5) + 2; i++) {
+      aa.push(Math.ceil(Math.random() * 12));
+    }
+
+    val.val = aa;
+    function load(val) {
+      res.innerHTML = val.name + "<br>" + val.val;
+    }
+
+    load(val);
+  </script>
+</html>

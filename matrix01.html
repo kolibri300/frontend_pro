@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let n = 3;
+      let m = 3;
+      let aa = [];
+      // aa.push([])
+
+      for (let i = 0; i < n; i += 1) {
+        let new_aa = [];
+        for (let j = 0; j < m; j += 1) {
+          new_aa.push(Math.random());
+        }
+        aa.push(new_aa);
+      }
+      console.log(aa);
+    </script>
+  </body>
+</html>

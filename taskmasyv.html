@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <p id="masive"></p>
+    <p id="res"></p>
+  </body>
+  <script>
+    const res = document.getElementById("res");
+    const masive = document.getElementById("masive");
+    let a = [];
+    let sum = 0;
+    for (let i = 0; i <= 10; i++) {
+      a.push(Math.ceil(Math.random() * 11));
+    }
+    for (let i = 0; i < a.length; i++) {
+      if (i % 2 === 0) {
+        sum += a[i];
+      }
+    }
+    masive.innerHTML = a;
+    res.innerHTML = sum;
+  </script>
+</html>

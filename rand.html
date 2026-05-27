@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body></body>
+  <script>
+    let a = Math.ceil(Math.random() * 9) + 1;
+    let b = Math.ceil(Math.random() * 9) + 1;
+
+    let c = Math.min(a / b, b / a);
+
+    let ser = ((a + b) * c) / 2;
+
+    let vyd = 1 / (a + b + ser);
+
+    let wa = vyd * a;
+    let f = vyd * ser;
+    let wb = vyd * b;
+    console.log(a, b);
+    console.log(wa, f, wb);
+    console.log(wa + f + wb);
+  </script>
+</html>

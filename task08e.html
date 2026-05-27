@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <p id="res"></p>
+    <script>
+      let res = document.getElementById("res");
+      let a = Math.ceil(Math.random() * 100 - 50);
+      let c;
+      if ((a > -5 && a < -1) || (a >= 15 && a <= 18)) {
+        c = "Число " + a + " є в межах (-5;-1) або [15,18]";
+      } else {
+        c = "Число " + a + " не є в межах (-5;-1) або [15,18]";
+      }
+      res.innerHTML = c;
+    </script>
+  </body>
+</html>

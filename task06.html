@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <p id="res"></p>
+    <script>
+      let p = document.getElementById("res");
+      let a = Math.ceil(Math.random() * 100 - 51);
+      let c = "";
+      if (a > 0 && a % 4 === 0) {
+        c = "Число " + a + " є додатнім та ділеться націло на 4";
+      } else {
+        c = "Число " + a + " не є додатнім та не ділеться націло на 4";
+      }
+      p.innerHTML = c;
+    </script>
+  </body>
+</html>

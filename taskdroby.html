@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div>
+      <p id="num1"></p>
+      <p>-</p>
+      <p id="num2"></p>
+    </div>
+    <select name="" id="select">
+      <option value=">">></option>
+      <option value="<"><</option>
+      <option value="=">=</option>
+    </select>
+    <div>
+      <p id="num3"></p>
+      <p>-</p>
+      <p id="num4"></p>
+    </div>
+
+    <p id="result"></p>
+    <p></p>
+    <button id="btn">Провірити</button>
+    <p></p>
+    <button id="reg">Перегенерувати</button>
+  </body>
+  <script>
+    const p1 = document.getElementById("num1");
+    const p2 = document.getElementById("num2");
+    const p3 = document.getElementById("num3");
+    const p4 = document.getElementById("num4");
+    const sel = document.getElementById("select");
+    const res = document.getElementById("result");
+    const btn = document.getElementById("btn");
+    const reg = document.getElementById("reg");
+    btn.addEventListener("click", check);
+    reg.addEventListener("click", rand);
+    var a = 0;
+    var b = 0;
+    var c = 0;
+    var d = 0;
+    function rand() {
+      const a1 = Math.ceil(Math.random() * 10);
+      let a2 = Math.ceil(Math.random() * 10);
+      while (a1 > a2) {
+        a2 = Math.ceil(Math.random() * 10);
+      }
+
+      p1.innerHTML = a1;
+      a = a1;
+      p2.innerHTML = a2;
+      b = a2;
+      const b1 = Math.ceil(Math.random() * 10);
+      let b2 = Math.ceil(Math.random() * 10);
+      while (b1 > b2) {
+        b2 = Math.ceil(Math.random() * 10);
+      }
+      p3.innerHTML = b1;
+      c = b1;
+      p4.innerHTML = b2;
+      d = b2;
+    }
+
+    function check() {
+      const c1 = a / b;
+      const c2 = c / d;
+
+      if (c1 > c2 && sel.value === ">") {
+        res.innerHTML = "Правильно";
+      } else if (c1 < c2 && sel.value === "<") {
+        res.innerHTML = "Правильно";
+      } else if (c1 > c2 && sel.value === ">") {
+        res.innerHTML = "Правильно";
+      } else {
+        res.innerHTML = "Не првально";
+      }
+    }
+    rand();
+  </script>
+</html>
