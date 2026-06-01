@@ -30,6 +30,8 @@
 
       <div id="results"></div>
     </div>
+
+    <p id="save"></p>
   </body>
   <script>
     let aa = [];
@@ -109,6 +111,7 @@
     result = sort(aa, obj);
 
     results(names, aa, result, p);
+    save(names, aa);
 
     function sum(aa) {
       let sum = [0, 0, 0, 0, 0];
@@ -181,8 +184,6 @@
       }
     }
     function results(names, aa, result, p) {
-      console.log(names);
-
       let div = document.getElementById("results");
       let table = document.createElement("table");
       for (let i = 0; i < result.length; i++) {
@@ -210,6 +211,15 @@
         table.appendChild(tr);
       }
       div.appendChild(table);
+    }
+    function save(names, aa) {
+      let s = {
+        teams: names,
+        result: aa,
+      };
+      const js = JSON.stringify(s);
+
+      document.getElementById("save").innerHTML = js;
     }
   </script>
 </html>
