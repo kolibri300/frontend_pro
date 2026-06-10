@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <label for="">Широта</label>
+    <input id="sh" value="50.40401810875884" type="text" />
+
+    <label for="">Довгота</label>
+    <input id="do" value="24.23476523331351" type="text" />
+
+    <button id="btn">Отримати погоду</button>
+    <p id="res"></p>
+  </body>
+  <script>
+    let lat = document.getElementById("sh");
+    let lon = document.getElementById("do");
+    let btn = document.getElementById("btn");
+    btn.addEventListener("click", load);
+
+    function load() {
+      query =
+        "https://api.open-meteo.com/v1/forecast?latitude=" +
+        lat.value +
+        "&longitude=" +
+        lon.value +
+        "&current_weather=true";
+      fetch(query)
+        .then((response) => response.json())
+        .then(function (a) {
+          console.log(a);
+          render(a.current_weather.temperature, a.current_weather.windspeed);
+        });
+
+      function render(temperature, windspeed) {
+        document.getElementById("res").innerHTML =
+          "Температура: " +
+          temperature +
+          "<br>" +
+          "Швидкість вітру: " +
+          windspeed;
+      }
+    }
+  </script>
+</html>

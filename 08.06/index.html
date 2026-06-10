@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="questions">
+      <h1><span id="n_qs">sdawdawd</span></h1>
+      <p id="Name_qs">Loremaddawdw ipsum dolor sit amet.</p>
+      <input type="radio" name="qs" id="v1" />
+      <label for="v1" id="qs1">answer 5</label>
+      <p></p>
+      <input type="radio" name="qs" id="v2" />
+      <label for="v2" id="qs2">answer 123</label>
+      <p></p>
+      <input type="radio" name="qs" id="v3" />
+      <label for="v3" id="qs3">answer 21312312312</label>
+      <p></p>
+      <input type="radio" name="qs" id="v4" />
+      <label for="v4" id="qs4">answer 2131231234</label>
+      <p></p>
+
+      <button id="ans">Відповісти</button>
+      <p id="fb"></p>
+      <button id="ch" class="hidden">Подивитися правильну відповідь</button>
+      <p id="tr_ans"></p>
+      <button id="next">Наступне питання</button>
+      <p>Всього питань: <span id="n_qs_all"></span></p>
+      <p>Кількість правильних: <span id="n_tr"></span></p>
+    </div>
+    <div id="conclusions" class="hidden">
+      <h1>Тест завершенно</h1>
+      <h1>
+        Правильно зроблено <span id="correct_answers"></span> з
+        <span id="n_questions"></span> питань
+      </h1>
+    </div>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
+<!--
+{
+  "question_arr": [
+    "Яка найбільша планета Сонячної системи?"
+  ],
+  "title_arr": [
+    "Запитання 2"
+  ],
+  "a1_arr": [
+    "Земля"
+  ],
+  "a2_arr": [
+    "Марс"
+  ],
+  "a3_arr": [
+    "Юпітер"
+  ],
+  "a4_arr": [
+    "Сатурн"
+  ],
+  "answer_arr": [
+    "Юпітер"
+  ],
+  "n_right_answer_arr": [
+    "3"
+  ],
+  "total_n": "2"
+}
+-->
